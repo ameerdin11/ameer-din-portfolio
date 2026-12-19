@@ -4,11 +4,11 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        frost: "#E9EEF0",
-        ink: "#0E1A22",
-        forest: { DEFAULT: "#0B5D3B", dark: "#084A2F", light: "#D4E6DC" },
-        rec: "#E5383B",
-        mist: "#C3CED3",
+        frost: "#F6F7F4",
+        ink: "#18241F",
+        forest: { DEFAULT: "#176B52", dark: "#10543F", light: "#E0EEE7" },
+        rec: "#3D8B68",
+        mist: "#DEE5E0",
       },
       fontFamily: {
         display: ["var(--font-display)", "system-ui", "sans-serif"],

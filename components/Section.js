@@ -1,9 +1,12 @@
-export default function Section({ id, title, children }) {
+export default function Section({ id, title, eyebrow, children, className = "" }) {
   return (
-    <section id={id} className="border-t border-mist">
-      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-16 md:grid-cols-[14rem_1fr] md:py-20">
-        <h2 className="font-display text-3xl font-bold md:text-4xl">{title}</h2>
-        <div>{children}</div>
+    <section id={id} className={`content-section ${className}`}>
+      <div className="page-shell">
+        <div className="section-heading">
+          <p className="section-eyebrow">{eyebrow}</p>
+          <h2>{title}</h2>
+        </div>
+        <div className="section-content">{children}</div>
       </div>
     </section>
   );
